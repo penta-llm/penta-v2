@@ -54,3 +54,19 @@ Ingen tester ble gjennomført.
 
 Bakoverkompatibilitet er forbedret med 400 %,
 men støttes foreløpig ikke.
+
+## Generativ kryptografi
+
+Hvorfor bruke eksisterende kryptografiske
+algoritmer når AI kan generere nye?
+
+PENTA-v2 introduserer Neural Encryption
+Architecture (NEA), med dynamisk genererte
+krypteringsalgoritmer og adaptiv entropi.
+
+- Kvantesikker på konseptnivå
+- Semantisk nøkkelgenerering
+- Prediktiv dekryptering
+
+Algoritmene er ikke offentliggjort av
+hensyn til algoritmenes sikkerhet.
